@@ -1,0 +1,1149 @@
+[
+  {
+    "id": 1,
+    "italian": "Buongiorno! Come stai?",
+    "difficulty": "beginner",
+    "category": "greetings",
+    "hints": [
+      "Buongiorno = Good morning/Good day",
+      "Come stai? = How are you? (informal)"
+    ],
+    "grammar_notes": "Use 'Come sta?' for formal situations with Lei (you formal)",
+    "alternatives": [
+      "Buongiorno! Come va?",
+      "Buongiorno! Come stai tu?"
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Bongiorno! Comme staje?",
+      "notes": "In Neapolitan: 'Bongiorno' (Buongiorno), 'comme' (come), 'staje' (stai). Neapolitan uses 'j' instead of 'i' in many conjugations."
+    },
+    "source": "Good morning! How are you?"
+  },
+  {
+    "id": 2,
+    "italian": "Vorrei un caffè, per favore.",
+    "difficulty": "beginner",
+    "category": "food",
+    "hints": [
+      "Vorrei = I would like (conditional of volere)",
+      "un caffè = a coffee"
+    ],
+    "grammar_notes": "Vorrei is more polite than 'voglio' (I want). Use it when ordering.",
+    "alternatives": [
+      "Vorrei un caffè, per piacere.",
+      "Potrei avere un caffè, per favore?"
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Vurria nu cafè, pe' piacere.",
+      "notes": "In Neapolitan: 'vurria' (vorrei), 'nu' (un), 'pe'' (per). Neapolitan frequently shortens prepositions."
+    },
+    "source": "I would like a coffee, please."
+  },
+  {
+    "id": 3,
+    "italian": "Dove si trova la stazione?",
+    "difficulty": "beginner",
+    "category": "directions",
+    "hints": [
+      "Dove = Where",
+      "si trova = is located (reflexive verb)",
+      "la stazione = the station"
+    ],
+    "grammar_notes": "Use 'si trova' for locations. It's more formal than 'è' (is).",
+    "alternatives": [
+      "Dov'è la stazione?",
+      "Dove posso trovare la stazione?"
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Addò sta 'a staziona?",
+      "notes": "In Neapolitan: 'addò' (dove), 'sta' (si trova/è), ''a' (la). Neapolitan uses apostrophes for articles."
+    },
+    "source": "Where is the station?"
+  },
+  {
+    "id": 4,
+    "italian": "Mi piace molto la musica italiana.",
+    "difficulty": "beginner",
+    "category": "preferences",
+    "hints": [
+      "Mi piace = I like (literally: it pleases me)",
+      "molto = very much",
+      "la musica = the music"
+    ],
+    "grammar_notes": "'Piacere' is used differently than English 'to like'. The thing liked is the subject.",
+    "alternatives": [
+      "Adoro la musica italiana.",
+      "La musica italiana mi piace molto."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Me piace assaje 'a musica italiana.",
+      "notes": "In Neapolitan: 'me' (mi), 'assaje' (molto), ''a' (la). 'Assaje' is a very common Neapolitan word for 'very much'."
+    },
+    "source": "I really like Italian music."
+  },
+  {
+    "id": 5,
+    "italian": "Quanto costa questo libro?",
+    "difficulty": "beginner",
+    "category": "shopping",
+    "hints": [
+      "Quanto = How much",
+      "costa = costs",
+      "questo = this"
+    ],
+    "grammar_notes": "Use 'quanto costa' for singular items, 'quanto costano' for plural.",
+    "alternatives": [
+      "Qual è il prezzo di questo libro?",
+      "Quanto viene questo libro?"
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Quant'costa stu libbro?",
+      "notes": "In Neapolitan: 'quant'' (quanto), 'stu' (questo), 'libbro' (libro). Double consonants are common in Neapolitan."
+    },
+    "source": "How much does this book cost?"
+  },
+  {
+    "id": 6,
+    "italian": "Sto imparando l'italiano da sei mesi.",
+    "difficulty": "intermediate",
+    "category": "time",
+    "hints": [
+      "Sto imparando = I am learning (present continuous)",
+      "da sei mesi = for six months",
+      "da = for (with time expressions)"
+    ],
+    "grammar_notes": "Use 'da' with time expressions to indicate duration. Use 'per' for future duration.",
+    "alternatives": [
+      "Studio l'italiano da sei mesi.",
+      "È da sei mesi che imparo l'italiano."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Sto 'mparann' 'o taliano 'a seje mise.",
+      "notes": "In Neapolitan: ''mparann'' (imparando), ''o' (l'/il), ''a' (da). Neapolitan often drops initial vowels."
+    },
+    "source": "I have been learning Italian for six months."
+  },
+  {
+    "id": 7,
+    "italian": "Se avessi tempo, viaggerei di più.",
+    "difficulty": "advanced",
+    "category": "conditional",
+    "hints": [
+      "Se avessi = If I had (imperfect subjunctive)",
+      "viaggerei = I would travel (conditional)",
+      "di più = more"
+    ],
+    "grammar_notes": "This is a hypothetical conditional (periodo ipotetico dell'irrealtà). Use imperfect subjunctive + conditional.",
+    "alternatives": [
+      "Se avessi più tempo, farei più viaggi.",
+      "Viaggerei di più se avessi tempo."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Si tenesse tiempo, viaggiarrìa cchiù.",
+      "notes": "In Neapolitan: 'si' (se), 'tenesse' (avessi), 'cchiù' (più). Neapolitan uses 'tenere' (to have) more than 'avere'."
+    },
+    "source": "If I had time, I would travel more."
+  },
+  {
+    "id": 8,
+    "italian": "Non ho ancora finito i compiti.",
+    "difficulty": "intermediate",
+    "category": "daily_activities",
+    "hints": [
+      "Non...ancora = not yet",
+      "ho finito = I have finished (passato prossimo)",
+      "i compiti = the homework"
+    ],
+    "grammar_notes": "'Ancora' goes between 'non' and the verb. Use passato prossimo with 'avere' for 'finire'.",
+    "alternatives": [
+      "Non ho terminato ancora i compiti.",
+      "I compiti non sono ancora finiti."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Nun aggio ancora fernuto 'e cumpite.",
+      "notes": "In Neapolitan: 'nun' (non), 'aggio' (ho), 'fernuto' (finito), ''e' (i/le). 'Fernì' is the Neapolitan verb for 'finire'."
+    },
+    "source": "I haven't finished my homework yet."
+  },
+  {
+    "id": 9,
+    "italian": "Che bella giornata!",
+    "difficulty": "beginner",
+    "category": "weather",
+    "hints": [
+      "Che = What a",
+      "bella = beautiful",
+      "giornata = day"
+    ],
+    "grammar_notes": "Use 'che' + adjective + noun for exclamations. No article needed.",
+    "alternatives": [
+      "Che giornata splendida!",
+      "Che giorno magnifico!"
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Che bella jurnata!",
+      "notes": "In Neapolitan: 'jurnata' (giornata). The 'j' sound is characteristic of Neapolitan pronunciation."
+    },
+    "source": "What a beautiful day!"
+  },
+  {
+    "id": 10,
+    "italian": "Devo andare dal dottore domani.",
+    "difficulty": "intermediate",
+    "category": "health",
+    "hints": [
+      "Devo = I must/have to",
+      "andare dal = to go to the (with people)",
+      "dottore = doctor"
+    ],
+    "grammar_notes": "Use 'dal/dalla' (da + il/la) when going to see a person. Use 'al/alla' for places.",
+    "alternatives": [
+      "Domani devo andare dal medico.",
+      "Ho un appuntamento dal dottore domani."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Aggi' 'a jì d' 'o dutture dimane.",
+      "notes": "In Neapolitan: 'aggi' 'a' (devo), 'jì' (andare), 'd'' (da), ''o' (il), 'dimane' (domani). 'Aggi' 'a' literally means 'I have to'."
+    },
+    "source": "I have to go to the doctor tomorrow."
+  },
+  {
+    "id": 11,
+    "italian": "Mi sono svegliato tardi stamattina.",
+    "difficulty": "intermediate",
+    "category": "daily_activities",
+    "hints": [
+      "Mi sono svegliato = I woke up (reflexive passato prossimo)",
+      "tardi = late",
+      "stamattina = this morning"
+    ],
+    "grammar_notes": "Reflexive verbs use 'essere' in passato prossimo. Past participle agrees with subject.",
+    "alternatives": [
+      "Stamattina mi sono alzato tardi.",
+      "Questa mattina mi sono svegliato in ritardo."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Me so' scetato tarde stammatina.",
+      "notes": "In Neapolitan: 'me so'' (mi sono), 'scetato' (svegliato), 'tarde' (tardi), 'stammatina' (stamattina). Neapolitan often simplifies consonant clusters."
+    },
+    "source": "I woke up late this morning."
+  },
+  {
+    "id": 12,
+    "italian": "Vorrei prenotare un tavolo per due persone.",
+    "difficulty": "intermediate",
+    "category": "restaurant",
+    "hints": [
+      "Vorrei = I would like",
+      "prenotare = to reserve/book",
+      "un tavolo = a table",
+      "per due persone = for two people"
+    ],
+    "grammar_notes": "Use 'vorrei' + infinitive for polite requests. 'Prenotare' is used for reservations.",
+    "alternatives": [
+      "Vorrei riservare un tavolo per due.",
+      "Potrei prenotare un tavolo per due persone?"
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Vurria prenutà nu tavulo pe' ddoje perzone.",
+      "notes": "In Neapolitan: 'vurria' (vorrei), 'prenutà' (prenotare), 'nu' (un), 'pe'' (per), 'ddoje' (due). Double consonants are very common."
+    },
+    "source": "I would like to reserve a table for two people."
+  },
+  {
+    "id": 13,
+    "italian": "Fa freddo oggi, mettiti il cappotto.",
+    "difficulty": "intermediate",
+    "category": "weather",
+    "hints": [
+      "Fa freddo = It's cold (with 'fare')",
+      "mettiti = put on (imperative reflexive)",
+      "il cappotto = the coat"
+    ],
+    "grammar_notes": "Weather expressions use 'fare'. Imperative reflexive: pronoun attaches to verb (tu form).",
+    "alternatives": [
+      "Oggi fa freddo, indossa il cappotto.",
+      "C'è freddo oggi, metti il cappotto."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Fa friddo oje, mettete 'o cappotto.",
+      "notes": "In Neapolitan: 'friddo' (freddo), 'oje' (oggi), 'mettete' (mettiti), ''o' (il). Neapolitan uses different imperative forms."
+    },
+    "source": "It's cold today, put on your coat."
+  },
+  {
+    "id": 14,
+    "italian": "Penso che sia una buona idea.",
+    "difficulty": "advanced",
+    "category": "opinions",
+    "hints": [
+      "Penso che = I think that",
+      "sia = is (subjunctive)",
+      "una buona idea = a good idea"
+    ],
+    "grammar_notes": "After 'pensare che' use subjunctive. 'Sia' is present subjunctive of 'essere'.",
+    "alternatives": [
+      "Credo che sia una buona idea.",
+      "Mi sembra una buona idea."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Penso ca è na bona idea.",
+      "notes": "In Neapolitan: 'ca' (che), 'na' (una), 'bona' (buona). Neapolitan often uses indicative instead of subjunctive in spoken language."
+    },
+    "source": "I think it's a good idea."
+  },
+  {
+    "id": 15,
+    "italian": "Sono nato a Roma nel 1990.",
+    "difficulty": "beginner",
+    "category": "personal_info",
+    "hints": [
+      "Sono nato = I was born (passato prossimo of nascere)",
+      "a Roma = in Rome",
+      "nel = in the (in + il)"
+    ],
+    "grammar_notes": "'Nascere' uses 'essere' in passato prossimo. Use 'a' for cities, 'in' for countries.",
+    "alternatives": [
+      "Sono nato a Roma nell'anno 1990.",
+      "La mia nascita è stata a Roma nel 1990."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "So' nato a Roma int' 'o 1990.",
+      "notes": "In Neapolitan: 'so'' (sono), 'int'' (nel/in), ''o' (il). Neapolitan contracts prepositions heavily."
+    },
+    "source": "I was born in Rome in 1990."
+  },
+  {
+    "id": 16,
+    "italian": "Mentre studiavo, è arrivato mio fratello.",
+    "difficulty": "advanced",
+    "category": "time",
+    "hints": [
+      "Mentre = While",
+      "studiavo = I was studying (imperfect)",
+      "è arrivato = arrived (passato prossimo)"
+    ],
+    "grammar_notes": "Use imperfect for ongoing action, passato prossimo for completed action that interrupts.",
+    "alternatives": [
+      "Stavo studiando quando è arrivato mio fratello.",
+      "Mio fratello è arrivato mentre studiavo."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Mentre studiavo, è arrivato 'o frate mio.",
+      "notes": "In Neapolitan: ''o frate' (il fratello). Word order can vary; 'mio' often comes after the noun."
+    },
+    "source": "While I was studying, my brother arrived."
+  },
+  {
+    "id": 17,
+    "italian": "Non vedo l'ora di andare in vacanza!",
+    "difficulty": "intermediate",
+    "category": "emotions",
+    "hints": [
+      "Non vedo l'ora = I can't wait (literally: I don't see the hour)",
+      "di andare = to go",
+      "in vacanza = on vacation"
+    ],
+    "grammar_notes": "'Non vedere l'ora di' + infinitive expresses anticipation. Very common expression.",
+    "alternatives": [
+      "Non vedo l'ora di partire per le vacanze!",
+      "Sono impaziente di andare in vacanza!"
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Nun veco ll'ora 'e jì 'n vacanza!",
+      "notes": "In Neapolitan: 'nun veco' (non vedo), 'll'ora' (l'ora), ''e' (di), 'jì' (andare), ''n' (in). Apostrophes indicate dropped sounds."
+    },
+    "source": "I can't wait to go on vacation!"
+  },
+  {
+    "id": 18,
+    "italian": "Hai ragione, mi dispiace.",
+    "difficulty": "beginner",
+    "category": "apologies",
+    "hints": [
+      "Hai ragione = You're right (literally: you have reason)",
+      "mi dispiace = I'm sorry"
+    ],
+    "grammar_notes": "'Avere ragione' means to be right. 'Dispiacere' works like 'piacere' (it displeases me).",
+    "alternatives": [
+      "Hai ragione, scusa.",
+      "È vero, mi scuso."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Tiene raggione, me dispiace.",
+      "notes": "In Neapolitan: 'tiene' (hai - from tenere), 'raggione' (ragione), 'me' (mi). 'Tenere' is used instead of 'avere' in many expressions."
+    },
+    "source": "You're right, I'm sorry."
+  },
+  {
+    "id": 19,
+    "italian": "Bisogna studiare per l'esame.",
+    "difficulty": "intermediate",
+    "category": "education",
+    "hints": [
+      "Bisogna = It's necessary/One must",
+      "studiare = to study",
+      "per l'esame = for the exam"
+    ],
+    "grammar_notes": "'Bisogna' is impersonal and always followed by infinitive. Similar to 'è necessario'.",
+    "alternatives": [
+      "È necessario studiare per l'esame.",
+      "Devo studiare per l'esame."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Bisogna studià pe' ll'esame.",
+      "notes": "In Neapolitan: 'studià' (studiare - infinitives often drop final 're'), 'pe'' (per), 'll'' (l'). Same structure as Italian."
+    },
+    "source": "It's necessary to study for the exam."
+  },
+  {
+    "id": 20,
+    "italian": "Che cosa stai facendo?",
+    "difficulty": "beginner",
+    "category": "questions",
+    "hints": [
+      "Che cosa = What",
+      "stai facendo = are you doing (present continuous)"
+    ],
+    "grammar_notes": "Present continuous: stare + gerund. Can also say 'Cosa fai?' (present simple).",
+    "alternatives": [
+      "Cosa fai?",
+      "Che fai?"
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Che staje facenno?",
+      "notes": "In Neapolitan: 'staje' (stai), 'facenno' (facendo). Gerunds often end in '-enno' instead of '-endo'."
+    },
+    "source": "What are you doing?"
+  },
+  {
+    "id": 21,
+    "italian": "Mia sorella è più alta di me.",
+    "difficulty": "intermediate",
+    "category": "comparisons",
+    "hints": [
+      "più...di = more...than",
+      "alta = tall",
+      "di me = than me"
+    ],
+    "grammar_notes": "Use 'più...di' for comparisons with pronouns/numbers. Use 'più...che' for comparing qualities.",
+    "alternatives": [
+      "Mia sorella è più alta rispetto a me.",
+      "Sono più basso di mia sorella."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "'A sora mia è cchiù avuta 'e me.",
+      "notes": "In Neapolitan: ''a sora' (la sorella), 'cchiù' (più), 'avuta' (alta), ''e' (di). 'Cchiù' is very characteristic of Neapolitan."
+    },
+    "source": "My sister is taller than me."
+  },
+  {
+    "id": 22,
+    "italian": "Spero di vederti presto!",
+    "difficulty": "intermediate",
+    "category": "farewells",
+    "hints": [
+      "Spero di = I hope to",
+      "vederti = to see you",
+      "presto = soon"
+    ],
+    "grammar_notes": "'Sperare di' + infinitive when subject is the same. Use 'che' + subjunctive for different subjects.",
+    "alternatives": [
+      "Spero di rivederti presto!",
+      "Ci vediamo presto!"
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Spero 'e te vedé presto!",
+      "notes": "In Neapolitan: ''e' (di), 'te vedé' (vederti - pronoun before verb). Infinitives often have accent on final vowel."
+    },
+    "source": "I hope to see you soon!"
+  },
+  {
+    "id": 23,
+    "italian": "Avrei dovuto chiamarti ieri.",
+    "difficulty": "advanced",
+    "category": "regrets",
+    "hints": [
+      "Avrei dovuto = I should have (conditional perfect of dovere)",
+      "chiamarti = to call you",
+      "ieri = yesterday"
+    ],
+    "grammar_notes": "Conditional perfect of modal verbs + infinitive expresses regret about past.",
+    "alternatives": [
+      "Dovevo chiamarti ieri.",
+      "Avrei dovuto telefonarti ieri."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Avessa avuto 'a te chiamà ajere.",
+      "notes": "In Neapolitan: 'avessa avuto 'a' (avrei dovuto), 'te chiamà' (chiamarti), 'ajere' (ieri). Complex past constructions differ significantly."
+    },
+    "source": "I should have called you yesterday."
+  },
+  {
+    "id": 24,
+    "italian": "Ci vediamo dopo!",
+    "difficulty": "beginner",
+    "category": "farewells",
+    "hints": [
+      "Ci vediamo = We'll see each other",
+      "dopo = later/after"
+    ],
+    "grammar_notes": "'Ci vediamo' is reflexive reciprocal. Very common informal farewell.",
+    "alternatives": [
+      "A dopo!",
+      "Ci vediamo più tardi!"
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Ce vedimmo appriesso!",
+      "notes": "In Neapolitan: 'ce vedimmo' (ci vediamo), 'appriesso' (dopo). 'Appriesso' literally means 'behind/after'."
+    },
+    "source": "See you later!"
+  },
+  {
+    "id": 25,
+    "italian": "Non mi piacciono le verdure.",
+    "difficulty": "beginner",
+    "category": "food",
+    "hints": [
+      "Non mi piacciono = I don't like (plural)",
+      "le verdure = vegetables"
+    ],
+    "grammar_notes": "Use 'piacciono' (plural) when the thing liked is plural. Subject is 'le verdure'.",
+    "alternatives": [
+      "Le verdure non mi piacciono.",
+      "Non amo le verdure."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Nun me piàceno 'e verdure.",
+      "notes": "In Neapolitan: 'nun me' (non mi), 'piàceno' (piacciono), ''e' (le). Plural verb endings often use '-eno'."
+    },
+    "source": "I don't like vegetables."
+  },
+  {
+    "id": 26,
+    "italian": "Quanto tempo ci vuole per arrivare?",
+    "difficulty": "intermediate",
+    "category": "travel",
+    "hints": [
+      "Quanto tempo = How much time",
+      "ci vuole = it takes (impersonal)",
+      "per arrivare = to arrive"
+    ],
+    "grammar_notes": "'Volerci' is impersonal: 'ci vuole' (singular), 'ci vogliono' (plural). Means 'to take time'.",
+    "alternatives": [
+      "Quanto tempo serve per arrivare?",
+      "Quanto ci metti per arrivare?"
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Quant'tiempo ce vò pe' arrivà?",
+      "notes": "In Neapolitan: 'quant'' (quanto), 'ce vò' (ci vuole), 'pe'' (per), 'arrivà' (arrivare). 'Vò' is short for 'vole' (vuole)."
+    },
+    "source": "How long does it take to get there?"
+  },
+  {
+    "id": 27,
+    "italian": "Ieri sera sono andato al cinema con gli amici.",
+    "difficulty": "intermediate",
+    "category": "entertainment",
+    "hints": [
+      "Ieri sera = Last night/Yesterday evening",
+      "sono andato = I went (passato prossimo)",
+      "al cinema = to the cinema",
+      "con gli amici = with friends"
+    ],
+    "grammar_notes": "'Andare' uses 'essere' in passato prossimo. 'Al' = a + il (to the).",
+    "alternatives": [
+      "Ieri sera ho visto un film al cinema con gli amici.",
+      "Sono stato al cinema con gli amici ieri sera."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Ajere sera so' juto 'o cinema cu ll'amice.",
+      "notes": "In Neapolitan: 'ajere' (ieri), 'so' juto' (sono andato), ''o' (al), 'cu' (con), 'll'' (gli). 'Jì' (andare) becomes 'juto' in past."
+    },
+    "source": "Last night I went to the cinema with friends."
+  },
+  {
+    "id": 28,
+    "italian": "Mi fa male la testa.",
+    "difficulty": "beginner",
+    "category": "health",
+    "hints": [
+      "Mi fa male = It hurts me",
+      "la testa = the head"
+    ],
+    "grammar_notes": "'Fare male' means to hurt. The body part is the subject. Can also say 'Ho mal di testa'.",
+    "alternatives": [
+      "Ho mal di testa.",
+      "Ho un mal di testa."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Me fa male 'a capa.",
+      "notes": "In Neapolitan: 'me' (mi), ''a capa' (la testa). 'Capa' is the Neapolitan word for head, very different from Italian 'testa'."
+    },
+    "source": "My head hurts. / I have a headache."
+  },
+  {
+    "id": 29,
+    "italian": "Sarebbe meglio partire presto domani.",
+    "difficulty": "advanced",
+    "category": "suggestions",
+    "hints": [
+      "Sarebbe meglio = It would be better",
+      "partire = to leave/depart",
+      "presto = early"
+    ],
+    "grammar_notes": "'Sarebbe meglio' + infinitive for suggestions. Conditional of 'essere' + 'meglio'.",
+    "alternatives": [
+      "Converrebbe partire presto domani.",
+      "È meglio partire presto domani."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Sarrìa meglio partì presto dimane.",
+      "notes": "In Neapolitan: 'sarrìa' (sarebbe), 'partì' (partire), 'dimane' (domani). Conditional forms are similar but with different endings."
+    },
+    "source": "It would be better to leave early tomorrow."
+  },
+  {
+    "id": 30,
+    "italian": "Posso aiutarti con qualcosa?",
+    "difficulty": "beginner",
+    "category": "offers",
+    "hints": [
+      "Posso = Can I/May I",
+      "aiutarti = help you",
+      "con qualcosa = with something"
+    ],
+    "grammar_notes": "'Potere' + infinitive for offers and requests. 'Aiutare' takes direct object.",
+    "alternatives": [
+      "Ti posso aiutare?",
+      "Hai bisogno di aiuto?"
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Pozzo ajutà cu quacche cosa?",
+      "notes": "In Neapolitan: 'pozzo' (posso), 'ajutà' (aiutare - pronoun separate), 'cu' (con), 'quacche' (qualche). Pronouns often separate from infinitives."
+    },
+    "source": "Can I help you with something?"
+  },
+  {
+    "id": 31,
+    "italian": "Mio padre lavora in banca da vent'anni.",
+    "difficulty": "intermediate",
+    "category": "work",
+    "hints": [
+      "lavora = works",
+      "in banca = in a bank",
+      "da vent'anni = for twenty years"
+    ],
+    "grammar_notes": "Use 'da' + time expression for duration that continues to present. 'Vent'anni' = venti anni.",
+    "alternatives": [
+      "Mio padre è impiegato in banca da vent'anni.",
+      "Sono vent'anni che mio padre lavora in banca."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "'O pate mio fatica 'n banca 'a vint'anne.",
+      "notes": "In Neapolitan: ''o pate' (il padre), 'fatica' (lavora - 'faticà' means to work), ''n' (in), ''a' (da), 'vint'' (venti). 'Faticà' is the common word for work."
+    },
+    "source": "My father has been working in a bank for twenty years."
+  },
+  {
+    "id": 32,
+    "italian": "Che ne pensi di questo ristorante?",
+    "difficulty": "intermediate",
+    "category": "opinions",
+    "hints": [
+      "Che ne pensi = What do you think (of it)",
+      "di questo = of this",
+      "ristorante = restaurant"
+    ],
+    "grammar_notes": "'Pensare' + 'ne' (of it) + 'di' (of). 'Ne' is a partitive pronoun referring to the topic.",
+    "alternatives": [
+      "Cosa pensi di questo ristorante?",
+      "Qual è la tua opinione su questo ristorante?"
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Che ne pienze 'e stu ristorante?",
+      "notes": "In Neapolitan: 'pienze' (pensi), ''e' (di), 'stu' (questo). Structure is similar but pronunciation differs."
+    },
+    "source": "What do you think of this restaurant?"
+  },
+  {
+    "id": 33,
+    "italian": "Parla come mangi.",
+    "difficulty": "intermediate",
+    "category": "idioms",
+    "hints": [
+      "Parla = Speak",
+      "come = as/like",
+      "mangi = you eat"
+    ],
+    "grammar_notes": "Imperative + 'come' + present tense. Italian idiom meaning 'speak plainly'.",
+    "alternatives": [
+      "Parla in modo semplice.",
+      "Parla chiaramente."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Parla comme mange.",
+      "notes": "In Neapolitan: 'comme' (come), 'mange' (mangi)."
+    },
+    "source": "Speak as you eat. (Italian idiom meaning 'speak plainly/simply')"
+  },
+  {
+    "id": 34,
+    "italian": "In bocca al lupo!",
+    "difficulty": "beginner",
+    "category": "idioms",
+    "hints": [
+      "In bocca = In the mouth",
+      "al lupo = to the wolf"
+    ],
+    "grammar_notes": "Italian idiom for 'good luck'. Response is 'Crepi il lupo!' (May the wolf die!).",
+    "alternatives": [
+      "Buona fortuna!",
+      "Auguri!"
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Int' 'a vocca d' 'o lupo!",
+      "notes": "In Neapolitan: 'int'' (in), ''a vocca' (la bocca), 'd'' (di), ''o' (il)."
+    },
+    "source": "Into the wolf's mouth! (Italian expression for 'good luck')"
+  },
+  {
+    "id": 35,
+    "italian": "Ogni cosa è illuminata.",
+    "difficulty": "intermediate",
+    "category": "quotes",
+    "hints": [
+      "Ogni cosa = Everything",
+      "è illuminata = is illuminated"
+    ],
+    "grammar_notes": "Present passive with 'essere' + past participle.",
+    "alternatives": [
+      "Tutto è illuminato.",
+      "Ogni cosa è rischiarata."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Ogne cosa è allummenata.",
+      "notes": "In Neapolitan: 'ogne' (ogni), 'allummenata' (illuminata)."
+    },
+    "source": "Everything is illuminated. (From the movie 'Everything Is Illuminated' - Italian title, 2005)"
+  },
+  {
+    "id": 36,
+    "italian": "Chi dorme non piglia pesci.",
+    "difficulty": "intermediate",
+    "category": "proverbs",
+    "hints": [
+      "Chi dorme = Who sleeps",
+      "non piglia = doesn't catch",
+      "pesci = fish"
+    ],
+    "grammar_notes": "Italian proverb. 'Piglia' is informal for 'prende' (catches).",
+    "alternatives": [
+      "Chi dorme non prende pesci."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Chi dorme nun piglia pesce.",
+      "notes": "In Neapolitan: 'nun' (non), 'pesce' (pesci - singular used)."
+    },
+    "source": "He who sleeps doesn't catch fish. (Italian proverb meaning 'you snooze, you lose')"
+  },
+  {
+    "id": 37,
+    "italian": "L'amore vince sempre.",
+    "difficulty": "beginner",
+    "category": "emotions",
+    "hints": [
+      "L'amore = Love",
+      "vince = wins",
+      "sempre = always"
+    ],
+    "grammar_notes": "Simple present tense. Common romantic expression.",
+    "alternatives": [
+      "L'amore trionfa sempre.",
+      "L'amore conquista tutto."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "L'ammore vence sempe.",
+      "notes": "In Neapolitan: 'ammore' (amore), 'vence' (vince), 'sempe' (sempre)."
+    },
+    "source": "Love always wins."
+  },
+  {
+    "id": 38,
+    "italian": "Meglio tardi che mai.",
+    "difficulty": "beginner",
+    "category": "proverbs",
+    "hints": [
+      "Meglio = Better",
+      "tardi = late",
+      "che = than",
+      "mai = never"
+    ],
+    "grammar_notes": "Comparative structure: meglio...che. Common Italian proverb.",
+    "alternatives": [
+      "È meglio tardi che mai."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Meglio tarde ca maje.",
+      "notes": "In Neapolitan: 'tarde' (tardi), 'ca' (che), 'maje' (mai)."
+    },
+    "source": "Better late than never. (Italian proverb)"
+  },
+  {
+    "id": 39,
+    "italian": "Dolce far niente.",
+    "difficulty": "intermediate",
+    "category": "lifestyle",
+    "hints": [
+      "Dolce = Sweet",
+      "far niente = doing nothing"
+    ],
+    "grammar_notes": "'Far' is shortened form of 'fare'. Expression describes pleasant idleness.",
+    "alternatives": [
+      "Il piacere di non fare nulla."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Doce fa' niente.",
+      "notes": "In Neapolitan: 'doce' (dolce), 'fa'' (fare)."
+    },
+    "source": "The sweetness of doing nothing. (Italian expression for pleasant idleness)"
+  },
+  {
+    "id": 40,
+    "italian": "Roma non fu fatta in un giorno.",
+    "difficulty": "intermediate",
+    "category": "proverbs",
+    "hints": [
+      "Roma = Rome",
+      "non fu fatta = wasn't built",
+      "in un giorno = in one day"
+    ],
+    "grammar_notes": "Passato remoto passive: 'fu fatta' (was built). Historical proverb.",
+    "alternatives": [
+      "Roma non è stata costruita in un giorno."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Roma nun fu fatta 'n nu juorno.",
+      "notes": "In Neapolitan: 'nun' (non), ''n' (in), 'nu' (un), 'juorno' (giorno)."
+    },
+    "source": "Rome wasn't built in a day. (Italian proverb)"
+  },
+  {
+    "id": 41,
+    "italian": "Quando c'è la salute, c'è tutto.",
+    "difficulty": "intermediate",
+    "category": "health",
+    "hints": [
+      "Quando = When",
+      "c'è = there is",
+      "la salute = health",
+      "tutto = everything"
+    ],
+    "grammar_notes": "'C'è' (ci + è) means 'there is'. Common Italian saying about health.",
+    "alternatives": [
+      "La salute è la cosa più importante."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Quanno ce sta 'a salute, ce sta tutto.",
+      "notes": "In Neapolitan: 'quanno' (quando), 'ce sta' (c'è), ''a' (la)."
+    },
+    "source": "When there's health, there's everything. (Italian saying)"
+  },
+  {
+    "id": 42,
+    "italian": "A caval donato non si guarda in bocca.",
+    "difficulty": "advanced",
+    "category": "proverbs",
+    "hints": [
+      "A caval donato = To a given horse",
+      "non si guarda = one doesn't look",
+      "in bocca = in the mouth"
+    ],
+    "grammar_notes": "Impersonal 'si' construction. Ancient proverb about gifts.",
+    "alternatives": [
+      "Non si critica un regalo."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "A cavallo regalato nun se guarda 'n vocca.",
+      "notes": "In Neapolitan: 'nun se' (non si), ''n vocca' (in bocca)."
+    },
+    "source": "Don't look a gift horse in the mouth. (Italian proverb)"
+  },
+  {
+    "id": 43,
+    "italian": "Il tempo è denaro.",
+    "difficulty": "beginner",
+    "category": "work",
+    "hints": [
+      "Il tempo = Time",
+      "è = is",
+      "denaro = money"
+    ],
+    "grammar_notes": "Simple equation with 'essere'. Universal business saying.",
+    "alternatives": [
+      "Il tempo vale denaro.",
+      "Il tempo è prezioso come il denaro."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "'O tiempo è denaro.",
+      "notes": "In Neapolitan: ''o tiempo' (il tempo). Same structure."
+    },
+    "source": "Time is money. (Common business expression)"
+  },
+  {
+    "id": 44,
+    "italian": "Finché c'è vita, c'è speranza.",
+    "difficulty": "intermediate",
+    "category": "motivation",
+    "hints": [
+      "Finché = As long as",
+      "c'è vita = there is life",
+      "speranza = hope"
+    ],
+    "grammar_notes": "'Finché' introduces temporal clause. Inspirational saying.",
+    "alternatives": [
+      "Dove c'è vita, c'è speranza."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Fino a che ce sta vita, ce sta speranza.",
+      "notes": "In Neapolitan: 'fino a che' (finché), 'ce sta' (c'è)."
+    },
+    "source": "While there's life, there's hope. (Italian saying)"
+  },
+  {
+    "id": 45,
+    "italian": "Chi va piano, va sano e va lontano.",
+    "difficulty": "intermediate",
+    "category": "proverbs",
+    "hints": [
+      "Chi va = Who goes",
+      "piano = slowly",
+      "sano = healthy",
+      "lontano = far"
+    ],
+    "grammar_notes": "Relative clause with repeated verb 'va'. Proverb about patience.",
+    "alternatives": [
+      "Chi va lentamente, arriva lontano."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Chi va chiano, va sano e va luntano.",
+      "notes": "In Neapolitan: 'chiano' (piano), 'luntano' (lontano)."
+    },
+    "source": "Who goes slowly, goes safely and goes far. (Italian proverb)"
+  },
+  {
+    "id": 46,
+    "italian": "Tutto è possibile se lo vuoi davvero.",
+    "difficulty": "intermediate",
+    "category": "motivation",
+    "hints": [
+      "Tutto = Everything",
+      "è possibile = is possible",
+      "se = if",
+      "lo vuoi = you want it",
+      "davvero = really"
+    ],
+    "grammar_notes": "Conditional clause with present tense. Motivational phrase.",
+    "alternatives": [
+      "Tutto è possibile se ci credi.",
+      "Niente è impossibile."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Tutto è pussibbile si 'o vvuò davero.",
+      "notes": "In Neapolitan: 'pussibbile' (possibile), 'si' (se), ''o vvuò' (lo vuoi), 'davero' (davvero)."
+    },
+    "source": "Everything is possible if you really want it."
+  },
+  {
+    "id": 47,
+    "italian": "Non tutte le ciambelle riescono col buco.",
+    "difficulty": "advanced",
+    "category": "proverbs",
+    "hints": [
+      "Non tutte = Not all",
+      "le ciambelle = the donuts",
+      "riescono = turn out",
+      "col buco = with the hole"
+    ],
+    "grammar_notes": "Idiomatic expression. 'Riescono' from 'riuscire' (to succeed/turn out).",
+    "alternatives": [
+      "Non tutto va sempre bene.",
+      "A volte le cose non vanno come previsto."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Nun tutte 'e ciambelle resceno c' 'o pertuso.",
+      "notes": "In Neapolitan: 'nun' (non), ''e' (le), 'resceno' (riescono), 'c'' (con), ''o pertuso' (il buco)."
+    },
+    "source": "Not all donuts come out with a hole. (Italian saying meaning 'things don't always go as planned')"
+  },
+  {
+    "id": 48,
+    "italian": "L'appetito vien mangiando.",
+    "difficulty": "intermediate",
+    "category": "food",
+    "hints": [
+      "L'appetito = Appetite",
+      "vien = comes (viene)",
+      "mangiando = eating (gerund)"
+    ],
+    "grammar_notes": "'Vien' is poetic form of 'viene'. Gerund shows simultaneous action.",
+    "alternatives": [
+      "L'appetito viene mangiando.",
+      "Più mangi, più hai fame."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "L'appetito vene magnanno.",
+      "notes": "In Neapolitan: 'vene' (viene), 'magnanno' (mangiando)."
+    },
+    "source": "Appetite comes while eating. (Italian proverb)"
+  },
+  {
+    "id": 49,
+    "italian": "Tra il dire e il fare c'è di mezzo il mare.",
+    "difficulty": "advanced",
+    "category": "proverbs",
+    "hints": [
+      "Tra = Between",
+      "il dire = saying",
+      "il fare = doing",
+      "c'è di mezzo = there is in between",
+      "il mare = the sea"
+    ],
+    "grammar_notes": "Infinitives used as nouns. Proverb about action vs. words.",
+    "alternatives": [
+      "È più facile dire che fare."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Tra 'o dicere e 'o fa' ce sta 'o mare 'n mezzo.",
+      "notes": "In Neapolitan: ''o dicere' (il dire), ''o fa'' (il fare), 'ce sta' (c'è), ''n mezzo' (di mezzo)."
+    },
+    "source": "Between saying and doing, there's the sea in between. (Italian proverb meaning 'easier said than done')"
+  },
+  {
+    "id": 50,
+    "italian": "Paese che vai, usanza che trovi.",
+    "difficulty": "advanced",
+    "category": "travel",
+    "hints": [
+      "Paese = Country/place",
+      "che vai = that you go to",
+      "usanza = custom",
+      "che trovi = that you find"
+    ],
+    "grammar_notes": "Parallel relative clauses. Proverb about cultural differences.",
+    "alternatives": [
+      "Ogni paese ha le sue usanze.",
+      "Ogni luogo ha le sue tradizioni."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Paese ca vaje, usanza ca truove.",
+      "notes": "In Neapolitan: 'ca' (che), 'vaje' (vai), 'truove' (trovi)."
+    },
+    "source": "Country you go to, custom you find. (Italian proverb similar to 'When in Rome, do as the Romans do')"
+  },
+  {
+    "id": 51,
+    "italian": "Dimmi con chi vai e ti dirò chi sei.",
+    "difficulty": "intermediate",
+    "category": "proverbs",
+    "hints": [
+      "Dimmi = Tell me",
+      "con chi vai = with whom you go",
+      "ti dirò = I will tell you",
+      "chi sei = who you are"
+    ],
+    "grammar_notes": "Imperative + future tense. Proverb about character judgment.",
+    "alternatives": [
+      "Si giudica una persona dalle sue compagnie."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Dimme cu chi vaje e te dico chi sì.",
+      "notes": "In Neapolitan: 'dimme' (dimmi), 'cu' (con), 'te dico' (ti dirò), 'sì' (sei)."
+    },
+    "source": "Tell me who you go with and I'll tell you who you are. (Italian proverb)"
+  },
+  {
+    "id": 52,
+    "italian": "Dopo la pioggia viene il sereno.",
+    "difficulty": "intermediate",
+    "category": "weather",
+    "hints": [
+      "Dopo = After",
+      "la pioggia = the rain",
+      "viene = comes",
+      "il sereno = clear weather"
+    ],
+    "grammar_notes": "Simple present for general truths. Metaphorical saying about hope.",
+    "alternatives": [
+      "Dopo la tempesta viene la calma.",
+      "Dopo le difficoltà arrivano tempi migliori."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Doppo 'a chiuvuta vene 'o sereno.",
+      "notes": "In Neapolitan: 'doppo' (dopo), ''a chiuvuta' (la pioggia), 'vene' (viene), ''o' (il)."
+    },
+    "source": "After the rain comes clear weather. (Italian saying meaning 'every cloud has a silver lining')"
+  },
+  {
+    "id": 53,
+    "italian": "Volere è potere.",
+    "difficulty": "beginner",
+    "category": "motivation",
+    "hints": [
+      "Volere = To want",
+      "è = is",
+      "potere = to be able/can"
+    ],
+    "grammar_notes": "Two infinitives used as nouns. Motivational saying.",
+    "alternatives": [
+      "Se vuoi, puoi.",
+      "Con la volontà tutto è possibile."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Vulé è puté.",
+      "notes": "In Neapolitan: 'vulé' (volere), 'puté' (potere)."
+    },
+    "source": "To want is to be able. (Italian saying meaning 'where there's a will, there's a way')"
+  },
+  {
+    "id": 54,
+    "italian": "Sbagliando si impara.",
+    "difficulty": "intermediate",
+    "category": "education",
+    "hints": [
+      "Sbagliando = Making mistakes (gerund)",
+      "si impara = one learns"
+    ],
+    "grammar_notes": "Gerund + impersonal 'si'. Educational proverb.",
+    "alternatives": [
+      "Dagli errori si impara.",
+      "Gli errori sono opportunità di apprendimento."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Sbagliann' s'impara.",
+      "notes": "In Neapolitan: 'sbagliann'' (sbagliando), 's'impara' (si impara)."
+    },
+    "source": "By making mistakes, one learns. (Italian proverb)"
+  },
+  {
+    "id": 55,
+    "italian": "Carpe diem - Cogli l'attimo.",
+    "difficulty": "intermediate",
+    "category": "quotes",
+    "hints": [
+      "Cogli = Seize (imperative)",
+      "l'attimo = the moment"
+    ],
+    "grammar_notes": "Imperative form of 'cogliere'. Famous Latin phrase translated to Italian.",
+    "alternatives": [
+      "Vivi il momento.",
+      "Approfitta del momento presente."
+    ],
+    "neapolitan_comparison": {
+      "neapolitan": "Coglie 'o mumiento.",
+      "notes": "In Neapolitan: 'coglie' (cogli), ''o mumiento' (l'attimo/il momento)."
+    },
+    "source": "Seize the day - Seize the moment. (From the movie 'Dead Poets Society' - Italian version, 1989)",
+    "cultural_note": "Famous Latin phrase popularized by the film"
+  }
+]

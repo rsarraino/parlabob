@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ParlaBob 1.31</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <img src="https://bob.ibm.com/icon.svg" width="32" height="32" alt="IBM Bob" />
+                <h1 class="logo">ParlaBob - Made with IBM Bob</h1>
+                <div class="header-stats">
+                    <div class="stat-item">
+                        <span class="stat-label">Streak</span>
+                        <span class="stat-value" id="streak-count">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Accuracy</span>
+                        <span class="stat-value" id="accuracy-rate">0%</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Total</span>
+                        <span class="stat-value" id="total-completed">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Navigation Tabs -->
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="sentences" accesskey="1">
+                    📝 Sentences
+                </button>
+                <button class="tab-btn" data-tab="stories" accesskey="2">
+                    📖 Stories
+                </button>
+                <button class="tab-btn" data-tab="statistics" accesskey="3">
+                    📊 Status
+                </button>
+                <button class="tab-btn" data-tab="settings" accesskey="4">
+                    ⚙️ Settings
+                </button>
+            </div>
+
+            <!-- Sentence Practice Tab -->
+            <div class="tab-content active" id="sentences-tab">
+                <!-- 
+                <div class="info-banner">
+                    <p>📚 Translate English sentences to both Standard Italian and Neapolitan dialect. Discover the rich linguistic heritage of Southern Italy!</p>
+                </div>Info Banner -->
+
+                <!-- Filters -->
+                <div class="filters">
+                    <div class="filter-group">
+                        <label for="difficulty-filter">Difficulty:</label>
+                        <select id="difficulty-filter" class="filter-select">
+                            <option value="all">All Levels</option>
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="category-filter">Category:</label>
+                        <select id="category-filter" class="filter-select">
+                            <option value="all">All Categories</option>
+                            <option value="greetings">Greetings</option>
+                            <option value="food">Food</option>
+                            <option value="travel">Travel</option>
+                            <option value="daily_activities">Daily Activities</option>
+                            <option value="shopping">Shopping</option>
+                            <option value="family">Family</option>
+                            <option value="weather">Weather</option>
+                            <option value="time">Time</option>
+                        </select>
+                    </div>
+                    <button id="random-sentence-btn" class="btn btn-secondary">🎲 Random</button>
+                </div>
+
+                <!-- Practice Area -->
+                <div class="practice-area">
+                    <div class="sentence-info">
+                        <span class="badge" id="difficulty-badge">Beginner</span>
+                        <span class="badge" id="category-badge">Greetings</span>
+                        <span class="progress-indicator" id="progress-indicator">1 / 30</span>
+                    </div>
+
+                    <div class="sentence-card">
+                        <div class="sentence-header">
+                            <h2>Translate to Italian:</h2>
+                        </div>
+                        <div class="source-sentence" id="source-sentence">
+                            Loading...
+                        </div>
+                    </div>
+
+                    <div class="input-area">
+                        <textarea
+                            id="user-input"
+                            class="translation-input"
+                            placeholder="Type your Italian translation here..."
+                            rows="3"
+                            autofocus
+                        ></textarea>
+                        <div class="input-actions">
+                            <button id="check-btn" class="btn btn-primary">
+                                ✓ Check Answer
+                            </button>
+                            <button id="hint-btn" class="btn btn-secondary">
+                                💡 Hint
+                            </button>
+                            <button id="skip-btn" class="btn btn-secondary">
+                                ⏭️ Skip
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Feedback Area -->
+                    <div class="feedback-area" id="feedback-area" style="display: none;">
+                        <div class="feedback-header">
+                            <span class="feedback-icon" id="feedback-icon">✓</span>
+                            <h3 class="feedback-title" id="feedback-title">Correct!</h3>
+                        </div>
+                        <div class="feedback-content">
+                            <div class="comparison">
+                                <div class="comparison-item">
+                                    <label>Your Answer:</label>
+                                    <p id="user-answer" class="user-answer"></p>
+                                </div>
+                                <div class="comparison-item">
+                                    <label>Correct Answer:</label>
+                                    <p id="correct-answer" class="correct-answer"></p>
+                                </div>
+                            </div>
+                            <div class="explanation" id="explanation"></div>
+                            <div class="grammar-notes" id="grammar-notes"></div>
+                            <div class="alternatives" id="alternatives"></div>
+                        </div>
+                        <div class="feedback-actions">
+                            <button id="next-btn" class="btn btn-primary">
+                                Next Sentence →
+                            </button>
+                            <button id="repeat-btn" class="btn btn-secondary">
+                                🔄 Try Again
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Hints Area -->
+                    <div class="hints-area" id="hints-area" style="display: none;">
+                        <h4>💡 Hints:</h4>
+                        <ul id="hints-list"></ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Story Practice Tab -->
+            <div class="tab-content" id="stories-tab">
+                <!-- 
+                <div class="info-banner">
+                    <p>📖 <strong>Story Translation Practice</strong> - Read English stories and translate them to Standard Italian. Perfect for building vocabulary and understanding context!</p>
+                </div>Info Banner -->
+
+                <!-- Story Filters -->
+                <div class="filters">
+                    <div class="filter-group">
+                        <label for="story-difficulty-filter">Difficulty:</label>
+                        <select id="story-difficulty-filter" class="filter-select">
+                            <option value="all">All Levels</option>
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="story-category-filter">Category:</label>
+                        <select id="story-category-filter" class="filter-select">
+                            <option value="all">All Categories</option>
+                            <option value="greetings">Greetings</option>
+                            <option value="food">Food</option>
+                            <option value="travel">Travel</option>
+                            <option value="daily_activities">Daily Activities</option>
+                            <option value="shopping">Shopping</option>
+                            <option value="family">Family</option>
+                            <option value="weather">Weather</option>
+                        </select>
+                    </div>
+                    <button id="random-story-btn" class="btn btn-secondary">🎲 Random Story</button>
+                </div>
+
+                <!-- Story Practice Area -->
+                <div class="practice-area">
+                    <div class="sentence-info">
+                        <span class="badge" id="story-difficulty-badge">Beginner</span>
+                        <span class="badge" id="story-category-badge">Daily Activities</span>
+                        <span class="progress-indicator" id="story-progress-indicator">1 / 15</span>
+                    </div>
+
+                    <div class="story-card">
+                        <h2 id="story-title">Story Title</h2>
+                        <div class="story-content">
+                            <div class="source-story" id="source-story">
+                                Loading story...
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="input-area">
+                        <textarea
+                            id="story-input"
+                            class="translation-input story-input"
+                            placeholder="Type your Italian translation here..."
+                            rows="8"
+                        ></textarea>
+                        <div class="input-actions">
+                            <button id="check-story-btn" class="btn btn-primary">
+                                ✓ Check Translation
+                            </button>
+                            <button id="story-hint-btn" class="btn btn-secondary">
+                                📚 Vocabulary
+                            </button>
+                            <button id="skip-story-btn" class="btn btn-secondary">
+                                ⏭️ Skip Story
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Story Feedback Area -->
+                    <div class="feedback-area" id="story-feedback-area" style="display: none;">
+                        <div class="feedback-header">
+                            <span class="feedback-icon" id="story-feedback-icon">✓</span>
+                            <h3 class="feedback-title" id="story-feedback-title">Great Work!</h3>
+                        </div>
+                        <div class="feedback-content">
+                            <div class="comparison">
+                                <div class="comparison-item">
+                                    <label>Your Translation:</label>
+                                    <p id="story-user-answer" class="user-answer"></p>
+                                </div>
+                                <div class="comparison-item">
+                                    <label>Correct Translation:</label>
+                                    <p id="story-correct-answer" class="correct-answer"></p>
+                                </div>
+                            </div>
+                            <div class="story-score">
+                                <h4>Similarity Score: <span id="similarity-score">0%</span></h4>
+                                <div class="score-bar">
+                                    <div class="score-fill" id="score-fill"></div>
+                                </div>
+                            </div>
+                            <div class="explanation" id="story-explanation"></div>
+                            <div class="grammar-notes" id="story-grammar-notes"></div>
+                        </div>
+                        <div class="feedback-actions">
+                            <button id="next-story-btn" class="btn btn-primary">
+                                Next Story →
+                            </button>
+                            <button id="repeat-story-btn" class="btn btn-secondary">
+                                🔄 Try Again
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Story Vocabulary Area -->
+                    <div class="hints-area" id="story-vocabulary-area" style="display: none;">
+                        <h4>📚 Vocabulary Help:</h4>
+                        <div id="vocabulary-list" class="vocabulary-grid"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statistics Tab -->
+            <div class="tab-content" id="statistics-tab">
+                <div class="stats-container">
+                    <h2>📊 Your Progress</h2>
+                    
+                    <!-- Overall Stats -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">🎯</div>
+                            <div class="stat-info">
+                                <h3 id="total-attempts">0</h3>
+                                <p>Total Attempts</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">✅</div>
+                            <div class="stat-info">
+                                <h3 id="correct-answers">0</h3>
+                                <p>Right Answers</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">📈</div>
+                            <div class="stat-info">
+                                <h3 id="accuracy-percentage">0%</h3>
+                                <p>Accuracy Percentage</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🔥</div>
+                            <div class="stat-info">
+                                <h3 id="current-streak">0</h3>
+                                <p>Current Streak</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Progress Chart -->
+                    <div class="chart-container">
+                        <h3>Progress Chart</h3>
+                        <canvas id="progress-chart"></canvas>
+                    </div>
+
+                    <!-- Category Mastery -->
+                    <div class="mastery-container">
+                        <h3>Category Mastery</h3>
+                        <div id="category-mastery"></div>
+                    </div>
+
+                    <!-- Weak Areas -->
+                    <div class="weak-areas-container">
+                        <h3>Areas for Improvement</h3>
+                        <div id="weak-areas"></div>
+                    </div>
+
+                    <!-- Recent Activity -->
+                    <div class="recent-activity-container">
+                        <h3>Recent Activity</h3>
+                        <div id="recent-activity"></div>
+                    </div>
+
+                    <!-- Export/Import -->
+                    <div class="data-management">
+                        <h3>Data Management</h3>
+                        <div class="btn-group">
+                            <button id="export-data-btn" class="btn btn-secondary">
+                                📥 Export Progress
+                            </button>
+                            <button id="import-data-btn" class="btn btn-secondary">
+                                📤 Import Progres
+                            </button>
+                            <button id="reset-data-btn" class="btn btn-danger">
+                                🗑️ Reset All Data
+                            </button>
+                        </div>
+                        <input type="file" id="import-file-input" accept=".json" style="display: none;">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Settings Tab -->
+            <div class="tab-content" id="settings-tab">
+                <div class="settings-container">
+                    <h2>⚙️ Settings</h2>
+                    
+                    <div class="settings-section">
+                        <h3>Practice settings</h3>
+                        <div class="setting-item">
+                            <label for="auto-next">
+                                <input type="checkbox" id="auto-next">
+                                Automatically advances to next sentence after right answer
+                            </label>
+                        </div>
+                        <div class="setting-item">
+                            <label for="show-hints">
+                                <input type="checkbox" id="show-hints" checked>
+                                Show hints
+                            </label>
+                        </div>
+                        <div class="setting-item">
+                            <label for="strict-mode">
+                                <input type="checkbox" id="strict-mode">
+                                Strict mode (need exact matching)
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3>Display settings</h3>
+                        <div class="setting-item">
+                            <label for="theme-select">Theme:</label>
+                            <select id="theme-select" class="filter-select">
+                                <option value="light">Light</option>
+                                <option value="dark">Dark</option>
+                                <option value="auto">Automatic (System)</option>
+                            </select>
+                        </div>
+                        <div class="setting-item">
+                            <label for="font-size">Font Size:</label>
+                            <input type="range" id="font-size" min="14" max="24" value="16">
+                            <span id="font-size-value">16px</span>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3>Shortcuts</h3>
+                        <div class="shortcuts-list">
+                            <div class="shortcut-item">
+                                <kbd>Enter</kbd>
+                                <span>Send answer</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <kbd>Ctrl/Cmd + N</kbd>
+                                <span>Next sentence</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <kbd>Ctrl/Cmd + R</kbd>
+                                <span>Repeat current sentence</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <kbd>Ctrl/Cmd + H</kbd>
+                                <span>Show tip</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <kbd>Ctrl/Cmd + S</kbd>
+                                <span>See stats</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <kbd>Esc</kbd>
+                                <span>Clean entry</span>
+                            </div>
+                            <div class="shortcut-item">
+                                <kbd>Alt + 1-4</kbd>
+                                <span>Alternate tabs</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="settings-section">
+                        <h3>About</h3>
+                        <p>ParlaBob 1.31</p>
+                        <p>Made with IBM Bob, a tool to learn Italian and Neapolitan dialect through typing practice.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 ParlaBob! Buono studio - Made with IBM Bob</p>
+            <p> <img src="https://bob.ibm.com/icon.svg" width="24" height="24" alt="IBM Bob" /></p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/statistics.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
